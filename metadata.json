@@ -1,0 +1,6 @@
+{
+  "name": "HR-11: New-Hire 30-60-90 Day Onboarding & Early-Turnover Tracker",
+  "description": "PGDM HR Capstone Decision-Support Prototype for 30-60-90 day onboarding analytics, leakage-free early-exit risk prediction, censored retention survival analysis, and human-verified HR evidence intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
